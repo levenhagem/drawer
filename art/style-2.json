@@ -1,0 +1,25 @@
+{
+  "id": "estilo-2",
+  "name": "Estilo 2 — ilustração minimalista",
+  "prompt": "Minimalist hand-drawn 2D illustration with soft watercolor textures and subtle paper grain. Simple, organic characters with stylized human anatomy, small expressive eyes, visible eyebrows, delicate noses and small closed mouths. Clean faces without blotches or excessive details. Soft, slightly irregular outlines, muted colors, minimal shading and very little depth. Natural, simplified body poses without realistic anatomical complexity. Organic hairstyles and distinctive character silhouettes. Abstract backgrounds with soft color transitions and minimal scenery. Intimate, poetic and contemplative atmosphere, resembling an independent illustrated storybook. Characters should look genuinely hand-drawn, with simplicity and personality. Avoid geometric bodies, perfectly circular heads, exaggerated expressions, realistic rendering, 3D effects and excessive details. Maintain the exact same illustration style, character proportions, facial features and color palette throughout every scene.",
+  "canvas": [
+    1080,
+    1080
+  ],
+  "assets": [],
+  "requiredVariants": {
+    "poses": [
+      "sentado",
+      "em pé",
+      "andando"
+    ],
+    "expressions": [
+      "neutro",
+      "feliz",
+      "triste",
+      "preocupado"
+    ],
+    "format": "transparent PNG or WebP"
+  },
+  "status": "awaiting illustrated assets"
+}
